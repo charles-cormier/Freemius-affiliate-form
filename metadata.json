@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Freemius Bulk Affiliate Manager",
+  "description": "A dashboard to bulk-enable and configure affiliate programs across multiple Freemius products using the REST API and Gemini AI for content generation.",
+  "requestFramePermissions": []
+}
